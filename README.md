@@ -30,3 +30,15 @@ A full-stack web application designed to streamline the operational lifecycle of
    spring.datasource.url=jdbc:mysql://localhost:3306/skilllab_db
    spring.datasource.username=root
    spring.datasource.password=YOUR_PASSWORD
+
+
+
+---
+
+### One Final Reminder!
+Make sure that the `application.properties` file you uploaded to GitHub actually has the password removed. It should look like this:
+`spring.datasource.password=YOUR_PASSWORD`
+
+If you accidentally uploaded your real password (`Praveen@23`), click on the `application.properties` file in GitHub, click the pencil icon (✏️), erase the password, and commit the change. 
+
+You are completely done! 🎉
