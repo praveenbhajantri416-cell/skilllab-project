@@ -29,7 +29,7 @@ A full-stack web application designed to streamline the operational lifecycle of
    ```properties
    spring.datasource.url=jdbc:mysql://localhost:3306/skilllab_db
    spring.datasource.username=root
-   spring.datasource.password=YOUR_PASSWORD
+   spring.datasource.password=Praveen@23
 
 
 
